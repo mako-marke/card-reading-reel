@@ -1,0 +1,10 @@
+{
+  "format": "vertical",
+  "fps": 30,
+  "videoFile": "input_v.mp4",
+  "audioFile": null,
+  "bgmFile": null,
+  "title": "ここにタイトルが入る",
+  "voiceTrack": null,
+  "durationSec": 30
+}
