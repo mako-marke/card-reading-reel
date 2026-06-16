@@ -176,11 +176,15 @@ const CharByChar: React.FC<{ text: string; frame: number; dur: number }> = ({
 }) => {
   return (
     <>
-      {Array.from(text).map((ch, i) => (
+      {Array.from(text).map((ch, i) =>
+        ch === "\n" ? (
+          <br key={i} />
+        ) : (
         <span key={i} style={{ opacity: charOpacity(i, frame, dur), display: "inline-block" }}>
           {ch === " " ? " " : ch}
         </span>
-      ))}
+        ),
+      )}
     </>
   );
 };
